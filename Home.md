@@ -17,9 +17,9 @@ Train Ticket Reservation System(TTRS) explores how computer technology can be us
 
 
 ### Contribution by
-SF ID:260848
-Name :Bravara Manohar
-Contact :9010465689
+SF ID:260848 <br>
+Name :Bravara Manohar <br>
+Contact :manohar.bravara@gmail.com <br>
 
 
 
